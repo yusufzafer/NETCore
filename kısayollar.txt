@@ -1,2 +1,4 @@
 Metni seçtikten sonra Shift+Alt+Aşağı ok metni aşağıya kopyalar.
+! işareti yazıp tab basarsan html doküman oluşturuyor
+
 
