@@ -1,6 +1,5 @@
-using Microsoft.Data.Sqlite;
 using Microsoft.EntityFrameworkCore;
-using StoreApp.Models;
+using Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -8,12 +7,13 @@ builder.Services.AddControllersWithViews();
 
 builder.Services.AddDbContext<RepositoryContext>(options =>
     {
-        options.UseSqlite(builder.Configuration.GetConnectionString("SqlConnection"));
+        options.UseSqlite(builder.Configuration.GetConnectionString("SqlConnection"),
+        b=>b.MigrationsAssembly("StoreApp"));
     }
 );
 
 var app = builder.Build();
-
+app.UseStaticFiles();
 app.UseHttpsRedirection();
 app.UseRouting();
 

@@ -1,7 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
-using StoreApp.Models;
-
+using Entities.Models;
+using Repositories;
 namespace StoreApp.Controllers
 {
     public class ProductController : Controller
@@ -14,13 +13,15 @@ namespace StoreApp.Controllers
         {
             _context = context;
         }
-        public IEnumerable<Product> Index()
+        public IActionResult Index()
         {
-            var context = new RepositoryContext(
-                new DbContextOptionsBuilder<RepositoryContext>()
-                .UseSqlite("Data Source = D:\\Git\\NETCore\\MVC\\Store\\StoreApp\\ProductDB.db")
-                .Options);
-            return context.Products;
+            var model = _context.Products.ToList();
+            return View(model);
+        }
+        public IActionResult Get(int id)
+        {
+            Product product = _context.Products.First(p=> p.ProductId.Equals(id));
+            return View(product);
         }
     }
 

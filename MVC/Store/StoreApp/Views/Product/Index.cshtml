@@ -1,0 +1,10 @@
+@model List<Product>
+<div class="row my-3">
+    @foreach (Product prd in Model)
+    {
+        <Partial name="_ProductCard" model="@prd" />
+    }
+</div>
+@section Footer {
+    Only for Index footer
+}

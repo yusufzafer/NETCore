@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Git\\.NetCore\\MVC\\Basics\\Basics.csproj": {}
+    "D:\\Git\\NETCore\\MVC\\Basics\\Basics.csproj": {}
   },
   "projects": {
-    "D:\\Git\\.NetCore\\MVC\\Basics\\Basics.csproj": {
+    "D:\\Git\\NETCore\\MVC\\Basics\\Basics.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Git\\.NetCore\\MVC\\Basics\\Basics.csproj",
+        "projectUniqueName": "D:\\Git\\NETCore\\MVC\\Basics\\Basics.csproj",
         "projectName": "Basics",
-        "projectPath": "D:\\Git\\.NetCore\\MVC\\Basics\\Basics.csproj",
+        "projectPath": "D:\\Git\\NETCore\\MVC\\Basics\\Basics.csproj",
         "packagesPath": "C:\\Users\\yusuf-gulerarslan862\\.nuget\\packages\\",
-        "outputPath": "D:\\Git\\.NetCore\\MVC\\Basics\\obj\\",
+        "outputPath": "D:\\Git\\NETCore\\MVC\\Basics\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\yusuf-gulerarslan862\\AppData\\Roaming\\NuGet\\NuGet.Config"
